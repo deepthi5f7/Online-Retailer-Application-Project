@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Your Cart</h2>
+{% for item in items %}
+<p>{{ item[0] }} - ${{ item[1] }} (Qty: {{ item[2] }})</p>
+{% endfor %}
+{% endblock %}

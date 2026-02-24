@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Products</h2>
+{% for p in products %}
+<p>
+    {{ p[1] }} - ${{ p[2] }}
+    <a href="/add_to_cart/{{ p[0] }}">Add to Cart</a>
+</p>
+{% endfor %}
+{% endblock %}
